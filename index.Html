@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>د. وسام الجمل - اتزان وتحول</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"/>
+  
+  <style>
+    /* ============================================================
+       🎨 كل التنسيقات (الألوان والخطوط والأشكال)
+       ============================================================ */
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(145deg, #0b0e1a 0%, #141b2b 100%);
+      min-height: 100vh;
+      padding: 15px;
+    }
+
+    .حاوية {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .بطاقة {
+      background: rgba(22, 30, 48, 0.85);
+      backdrop-filter: blur(12px);
+      border-radius: 48px;
+      padding: 35px 30px;
+      box-shadow: 0 25px 50px -8px rgba(0, 0, 0, 0.8);
+      border: 1px solid rgba(120, 180, 255, 0.08);
+      margin-bottom: 25px;
+    }
+
+    .عنوانرئيسي {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #d6e5ff;
+      text-align: center;
+    }
+
+    .عنوانرئيسي span {
+      background: linear-gradient(135deg, #b3d9ff, #7aa9ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .عنوانفرعي {
+      text-align: center;
+      color: #a1bbdd;
+      font-size: 1rem;
+      margin-top: 8px;
+      padding-bottom: 20px;
+      border-bottom: 1px dashed #2d405b;
+    }
+
+    .شارةمجاني {
+      display: inline-block;
+      background: #1f3a4b;
+      color: #8bcbff;
+      padding: 6px 22px;
+      border-radius: 60px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin: 12px auto 10px;
+      border: 1px solid #3a6280;
+      text-align: center;
+    }
+
+    .زر {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #2f4b77;
+      border: none;
+      padding: 14px 34px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: white;
+      cursor: pointer;
+      transition: 0.2s;
+      border: 1px solid #4d77b0;
+      letter-spacing: 0.3px;
+      width: 100%;
+    }
+
+    .زرأساسي {
+      background: linear-gradient(145deg, #3a6bb0, #2a4f88);
+      box-shadow: 0 6px 18px #1b3455;
+    }
+
+    .زرأساسي:hover {
+      transform: scale(1.01);
+      background: #4579c4;
+    }
+
+    .زرأخضر {
+      background: linear-gradient(145deg, #2d8f5e, #1f6f47);
+      border-color: #3aaa72;
+    }
+
+    .زرأخضر:hover {
+      background: #38a86e;
+    }
+
+    .زرأحمر {
+      background: linear-gradient(145deg, #a04040, #7a2f2f);
+      border-color: #c95555;
+    }
+
+    /* ===== حقول الإدخال ===== */
+    .مجموعةحقول {
+      margin-top: 20px;
+    }
+
+    .صفحقول {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .صفحقول .حقل {
+      flex: 1 1 180px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #aec9f0;
+      margin-bottom: 4px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 30px;
+      border: 1px solid #2c405e;
+      background: #0f1729;
+      color: #e4f0ff;
+      font-size: 0.95rem;
+      transition: 0.2s;
+      outline: none;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #6f9eff;
+      box-shadow: 0 0 0 3px rgba(85, 150, 255, 0.25);
+    }
+
+    textarea {
+      border-radius: 24px;
+      resize: vertical;
+      min-height: 75px;
+    }
+
+    /* ===== التقويم ===== */
+    .قسمالتقويم {
+      background: #111b2e;
+      border-radius: 30px;
+      padding: 22px 20px;
+      margin: 18px 0 10px;
+      border: 1px solid #2b4060;
+    }
+
+    .شبكةالتقويم {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .شبكةالتقويم input {
+      flex: 1 1 150px;
+    }
+
+    .شارةمحجوز {
+      display: inline-block;
+      background: #5a2a2a;
+      color: #ff9a9a;
+      padding: 4px 16px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid #8a3a3a;
+    }
+
+    .شارةمتاح {
+      display: inline-block;
+      background: #1a4a3a;
+      color: #7ae0b0;
+      padding: 4px 16px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border: 1px solid #2a7a5a;
+    }
+
+    /* ===== المميزات ===== */
+    .شبكةمميزات {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 25px 0;
+    }
+
+    .عنصرمميز {
+      background: #1b253b;
+      padding: 16px;
+      border-radius: 20px;
+      border-right: 4px solid #5f8cff;
+      color: #d2e3ff;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: 0.2s;
+    }
+
+    .عنصرمميز:hover {
+      transform: translateY(-3px);
+      background: #1f2b44;
+    }
+
+    .عنصرمميز i {
+      font-size: 1.4rem;
+      color: #6f9eff;
+      min-width: 30px;
+      margin-top: 2px;
+    }
+
+    .عنصرمميز strong {
+      display: block;
+      font-size: 0.95rem;
+      color: #eaf3ff;
+    }
+
+    .عنصرمميز small {
+      font-size: 0.85rem;
+      color: #acc2e6;
+    }
+
+    /* ===== أزرار التواصل ===== */
+    .صفتواصل {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .صفتواصل .زر {
+      flex: 1 1 140px;
+      background: #1b293f;
+      border-color: #3d5a7a;
+    }
+
+    .زرواتساب {
+      background: #1d4a3a;
+      border-color: #2a7a5a;
+    }
+    .زرواتساب:hover {
+      background: #256e52;
+    }
+
+    .زرفيسبوك {
+      background: #1d3557;
+      border-color: #3a5f8a;
+    }
+    .زرفيسبوك:hover {
+      background: #2a4a78;
+    }
+
+    .زرجوجل {
+      background: #1a2f44;
+      border-color: #3a7a9a;
+    }
+    .زرجوجل:hover {
+      background: #2a4a6a;
+    }
+
+    /* ===== لوحة التحكم ===== */
+    .لوحةالتحكم {
+      background: #111b2e;
+      border-radius: 30px;
+      padding: 25px;
+      margin-top: 25px;
+      border: 1px solid #2b4060;
+      overflow-x: auto;
+    }
+
+    .لوحةالتحكم h2 {
+      color: #c4ddff;
+      font-weight: 400;
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .لوحةالتحكم table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #d2e3ff;
+      font-size: 0.85rem;
+    }
+
+    .لوحةالتحكم th {
+      text-align: right;
+      padding: 10px 8px;
+      border-bottom: 2px solid #2d405b;
+      color: #9bc0ff;
+    }
+
+    .لوحةالتحكم td {
+      padding: 10px 8px;
+      border-bottom: 1px solid #1f3050;
+    }
+
+    .زرحذف {
+      background: #5a2a2a;
+      border: none;
+      color: #ff9a9a;
+      padding: 5px 14px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 0.75rem;
+      transition: 0.2s;
+    }
+
+    .زرحذف:hover {
+      background: #7a3a3a;
+    }
+
+    .رسالةفارغة {
+      text-align: center;
+      color: #6d89b0;
+      padding: 30px 0;
+    }
+
+    /* ============================================================
+       🔥 قسم الدكتور
+       ============================================================ */
+
+    .قسمالدكتور {
+      background: linear-gradient(145deg, #1a2a4a, #0f1a30);
+      border-radius: 32px;
+      padding: 35px 30px;
+      border: 1px solid #2a4a7a;
+      text-align: center;
+    }
+
+    .قسمالدكتور .اسمالدكتور {
+      color: #eaf3ff;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .قسمالدكتور .لقبالدكتور {
+      color: #7aa9ff;
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .قسمالدكتور .كلماتالدكتور {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin: 15px 0 20px;
+    }
+
+    .قسمالدكتور .كلمةواحدة {
+      background: rgba(26, 42, 74, 0.6);
+      border-radius: 16px;
+      padding: 14px 10px;
+      border: 1px solid #2a4a7a;
+      transition: 0.3s;
+    }
+
+    .قسمالدكتور .كلمةواحدة:hover {
+      transform: translateY(-3px);
+      background: rgba(42, 74, 122, 0.4);
+    }
+
+    .قسمالدكتور .كلمةواحدة i {
+      color: #f0c85a;
+      font-size: 1.4rem;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .قسمالدكتور .كلمةواحدة span {
+      color: #d6e5ff;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .قسمالدكتور .نصتعريفي {
+      color: #acc2e6;
+      line-height: 1.9;
+      font-size: 0.95rem;
+      max-width: 750px;
+      margin: 0 auto 15px;
+    }
+
+    /* ===== مربع التعافي ===== */
+    .قسمالدكتور .مربعتعافي {
+      background: rgba(26, 42, 74, 0.5);
+      border-radius: 20px;
+      padding: 18px 22px;
+      margin: 15px auto 20px;
+      border: 2px solid #f0c85a;
+      max-width: 650px;
+      box-shadow: 0 0 30px rgba(240, 200, 90, 0.1);
+    }
+
+    .قسمالدكتور .مربعتعافي h3 {
+      color: #f0c85a;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .قسمالدكتور .مربعتعافي p {
+      color: #d6e5ff;
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+
+    /* ===== معلومات التواصل ===== */
+    .قسمالدكتور .معلوماتالتواصل {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 18px 0;
+    }
+
+    .قسمالدكتور .معلوماتالتواصل .معلومة {
+      background: rgba(15, 23, 41, 0.7);
+      border-radius: 16px;
+      padding: 8px 20px;
+      border: 1px solid #2a4a7a;
+      color: #d6e5ff;
+      font-size: 0.9rem;
+      direction: ltr;
+    }
+
+    .قسمالدكتور .معلوماتالتواصل .معلومة i {
+      color: #7aa9ff;
+      margin-left: 8px;
+      direction: rtl;
+    }
+
+    .قسمالدكتور .معلوماتالتواصل .معلومة.عربي {
+      direction: rtl;
+    }
+
+    .قسمالدكتور .أيقوناتالتواصل {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+    }
+
+    .قسمالدكتور .أيقوناتالتواصل a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1b293f;
+      color: #d6e5ff;
+      padding: 10px 22px;
+      border-radius: 60px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      border: 1px solid #2a4a7a;
+      transition: 0.3s;
+    }
+
+    .قسمالدكتور .أيقوناتالتواصل a:hover {
+      background: #2a4a7a;
+      transform: scale(1.05);
+    }
+
+    .قسمالدكتور .أيقوناتالتواصل a i {
+      font-size: 1.2rem;
+    }
+
+    /* ===== التنبيه ===== */
+    .تنبيه {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #1b334f;
+      color: #d6e5ff;
+      padding: 14px 28px;
+      border-radius: 60px;
+      border: 1px solid #4a7ab0;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+      z-index: 999;
+      display: none;
+      font-weight: 600;
+      backdrop-filter: blur(12px);
+      max-width: 90%;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    .تنبيه.ظاهر {
+      display: block;
+      animation: نزول 0.3s ease;
+    }
+
+    @keyframes نزول {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+    }
+
+    .مؤشرتحميل {
+      display: none;
+      width: 18px;
+      height: 18px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top: 3px solid white;
+      animation: دوران 0.8s linear infinite;
+    }
+
+    @keyframes دوران {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .تذييل {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.75rem;
+      color: #6d89b0;
+      border-top: 1px solid #233552;
+      padding-top: 15px;
+    }
+
+    /* ===== توافق الجوال ===== */
+    @media (max-width: 600px) {
+      .بطاقة {
+        padding: 20px 15px;
+      }
+      .عنوانرئيسي {
+        font-size: 1.5rem;
+      }
+      .شبكةمميزات {
+        grid-template-columns: 1fr;
+      }
+      .صفحقول .حقل {
+        flex: 1 1 100%;
+      }
+      .لوحةالتحكم table {
+        font-size: 0.7rem;
+      }
+      .لوحةالتحكم td,
+      .لوحةالتحكم th {
+        padding: 6px 4px;
+      }
+      .قسمالدكتور .اسمالدكتور {
+        font-size: 1.3rem;
+      }
+      .قسمالدكتور .كلماتالدكتور {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .قسمالدكتور .معلوماتالتواصل .معلومة {
+        font-size: 0.75rem;
+        padding: 6px 12px;
+      }
+      .قسمالدكتور .أيقوناتالتواصل a {
+        padding: 8px 14px;
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="حاوية">
+    <!-- ===== التنبيه ===== -->
+    <div id="التنبيه" class="تنبيه"></div>
+
+    <!-- ========================================================== -->
+    <!-- البطاقة الرئيسية - الحجز                                   -->
+    <!-- ========================================================== -->
+    <div class="بطاقة">
+      <h1 class="عنوانرئيسي">🧠 <span>أول خطوة لفهم مشاعرك</span> 💭</h1>
+      <div class="عنوانفرعي">واكتشف سر العلاقات المتزنة في أقل من 10 دقائق!</div>
+      <div style="text-align:center;">
+        <span class="شارةمجاني"><i class="fas fa-gem"></i> كراش كورس مجاني 100%</span>
+      </div>
+
+      <div class="شبكةمميزات">
+        <div class="عنصرمميز"><i class="fas fa-redo-alt"></i><div><strong>١</strong><small>هتفهمي ليه بتكرري نفس المشاكل</small></div></div>
+        <div class="عنصرمميز"><i class="fas fa-heart"></i><div><strong>٢</strong><small>أول اختيار شعوري لزم تليه لنفسك</small></div></div>
+        <div class="عنصرمميز"><i class="fas fa-eye"></i><div><strong>٣</strong><small>وعيك الشعوري هو بداية التغيير</small></div></div>
+        <div class="عنصرمميز"><i class="fas fa-brain"></i><div><strong>٤</strong><small>المشاعر المسببة للمرض والألم</small></div></div>
+      </div>
+
+      <!-- نموذج التسجيل -->
+      <form onsubmit="return false;">
+        <div class="مجموعةحقول">
+          <div class="صفحقول">
+            <div class="حقل"><label>👤 الاسم *</label><input type="text" id="الاسم" placeholder="أدخل اسمك" /></div>
+            <div class="حقل"><label>📱 رقم التواصل *</label><input type="tel" id="رقمالتواصل" placeholder="01006874322" /></div>
+          </div>
+          <div class="صفحقول">
+            <div class="حقل"><label>📧 البريد الإلكتروني *</label><input type="email" id="البريد" placeholder="example@gmail.com" /></div>
+          </div>
+          <div class="حقل"><label>🎯 أكبر تحدي تواجهه</label><textarea id="التحدي" placeholder="اخبرنا عن اهدافك"></textarea></div>
+          <div class="حقل"><label>🌟 ماذا تريد أن تحقق؟</label><textarea id="الحلم" placeholder="اخبرنا عن احلامك"></textarea></div>
+        </div>
+
+        <!-- التقويم -->
+        <div class="قسمالتقويم">
+          <h3 style="color:#c4ddff; font-weight:400; margin-bottom:12px;">
+            <i class="far fa-calendar-alt"></i> 📅 احجز موعدك
+          </h3>
+          <div style="color:#8aa9d6; font-size:0.8rem; margin-bottom:10px; background:#0f1729; padding:8px 14px; border-radius:16px;">
+            <i class="fas fa-clock"></i> أوقات العمل: 
+            <span id="عرضاوقاتالعمل">جاري التحميل...</span>
+            <br>
+            <i class="fas fa-calendar-times"></i> الجمعة: <span style="color:#ff9a9a;">أجازة ❌</span>
+          </div>
+          <div class="شبكةالتقويم">
+            <input type="date" id="تاريخالموعد" onchange="التحققمنالتوفر()" />
+            <input type="time" id="وقتالموعد" onchange="التحققمنالتوفر()" />
+            <span id="حالةالتوفر"></span>
+          </div>
+        </div>
+
+        <button class="زر زرأساسي" onclick="التسجيل()">
+          <span id="نصالتسجيل"><i class="fas fa-check-circle"></i> سجل الآن</span>
+          <span class="مؤشرتحميل" id="مؤشرالتحميل"></span>
+        </button>
+      </form>
+
+      <!-- أزرار التواصل -->
+      <div class="صفتواصل">
+        <button class="زر زرواتساب" onclick="فتحاتساب()"><i class="fab fa-whatsapp"></i> واتساب</button>
+        <button class="زر زرفيسبوك" onclick="دخولفيسبوك()"><i class="fab fa-facebook"></i> فيسبوك</button>
+        <button class="زر زرجوجل" onclick="اضافةلتقويمجوجل()"><i class="fas fa-calendar-plus"></i> جوجل كالندر</button>
+      </div>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- لوحة التحكم                                                -->
+    <!-- ========================================================== -->
+    <div class="بطاقة">
+      <div class="لوحةالتحكم">
+        <h2><i class="fas fa-chart-pie"></i> 📊 الحجوزات المسجلة</h2>
+        <div id="قائمةالحجوزات"><div class="رسالةفارغة">📭 لا توجد حجوزات</div></div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:12px;">
+        <button class="زر زرأخضر" onclick="ارسال تذكير()" style="flex:1;"><i class="fab fa-whatsapp"></i> تذكير واتساب</button>
+        <button class="زر زرأساسي" onclick="تصديرالبيانات()" style="flex:1;"><i class="fas fa-download"></i> تصدير JSON</button>
+        <button class="زر زرأحمر" onclick="مسحالكل()" style="flex:0.5;"><i class="fas fa-trash"></i> مسح</button>
+      </div>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- قسم الدكتور                                                -->
+    <!-- ========================================================== -->
+    <div class="قسمالدكتور">
+      <div class="اسمالدكتور">د. وسام عبد الجواد الجمل</div>
+      <div class="لقبالدكتور">مدرية هندسة الاتزان والتحول والتعافي الشامل</div>
+
+      <div class="كلماتالدكتور">
+        <div class="كلمةواحدة"><i class="fas fa-balance-scale"></i><span>اتزان</span></div>
+        <div class="كلمةواحدة"><i class="fas fa-sync-alt"></i><span>تحول</span></div>
+        <div class="كلمةواحدة"><i class="fas fa-heartbeat"></i><span>تعافي</span></div>
+        <div class="كلمةواحدة"><i class="fas fa-user-check"></i><span>تمكين</span></div>
+      </div>
+
+      <div class="نصتعريفي">
+        د. وسام الجمل .. رحلة تحولية نحو السلام الداخلي والتوازن النفسي، من خلال منهجية متكاملة تجمع بين العلم والروحانيات لتعافي شامل.
+      </div>
+
+      <!-- ===== مربع التعافي ===== -->
+      <div class="مربعتعافي">
+        <h3>🌱 التعافي الشامل</h3>
+        <p>
+          رحلة التعافي تبدأ بخطوة .. نقدم لك الدعم والتمكين لاستعادة توازنك الداخلي، 
+          والتخلص من أنماط التفكير السلبية، وبناء حياة مليئة بالسلام والرضا.
+        </p>
+      </div>
+
+      <!-- ===== معلومات التواصل ===== -->
+      <div class="معلوماتالتواصل">
+        <div class="معلومة"><i class="fas fa-phone"></i> 01211933989</div>
+        <div class="معلومة"><i class="fas fa-phone-alt"></i> 01103159228</div>
+        <div class="معلومة عربي"><i class="fas fa-envelope"></i> drwisam@example.com</div>
+      </div>
+
+      <!-- ===== أيقونات التواصل ===== -->
+      <div class="أيقوناتالتواصل">
+        <a href="https://www.facebook.com/profile.php?id=61573508610585" target="_blank">
+          <i class="fab fa-facebook"></i> د. وسام الجمل
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61576772905755" target="_blank">
+          <i class="fab fa-facebook"></i> رحلة ذات
+        </a>
+        <a href="https://wa.me/201211933989" target="_blank">
+          <i class="fab fa-whatsapp"></i> واتساب
+        </a>
+      </div>
+    </div>
+
+    <!-- ===== التذييل ===== -->
+    <div class="تذييل">
+      <i class="fas fa-lock"></i> بياناتك آمنة · الكورس مجاني · نظام حجز ذكي
+    </div>
+  </div>
+
+  <!-- ========================================================== -->
+  <!-- جافا سكريبت                                                -->
+  <!-- ========================================================== -->
+  <script>
+    // ============================================================
+    // ⏰ إعدادات الموقع
+    // ============================================================
+
+    // أوقات العمل
+    const اوقاتالعمل = {
+      '0': { متاح: true, من: '10:00', إلى: '22:00' },
+      '1': { متاح: true, من: '10:00', إلى: '22:00' },
+      '2': { متاح: true, من: '10:00', إلى: '22:00' },
+      '3': { متاح: true, من: '10:00', إلى: '22:00' },
+      '4': { متاح: true, من: '10:00', إلى: '22:00' },
+      '5': { متاح: false, من: '00:00', إلى: '00:00' },
+      '6': { متاح: true, من: '12:00', إلى: '20:00' }
+    };
+
+    // ✅ رقم الدكتور الشخصي (للتذكير)
+    const رقم_الدكتور_الشخصي = '201211933989';
+
+    // ============================================================
+    // التخزين
+    // ============================================================
+
+    function جلبالحجوزات() {
+      const data = localStorage.getItem('حجوزات');
+      return data ? JSON.parse(data) : [];
+    }
+
+    function حفظالحجوزات(data) {
+      localStorage.setItem('حجوزات', JSON.stringify(data));
+    }
+
+    function توليدمعرف() {
+      return Date.now().toString(36) + Math.random().toString(36).substr(2, 5);
+    }
+
+    // ============================================================
+    // التنبيه
+    // ============================================================
+
+    function تنبيه(رسالة, مدة = 4000) {
+      const el = document.getElementById('التنبيه');
+      el.textContent = رسالة;
+      el.classList.add('ظاهر');
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove('ظاهر'), مدة);
+    }
+
+    // ============================================================
+    // عرض أوقات العمل
+    // ============================================================
+
+    function عرضاوقاتالعمل() {
+      const el = document.getElementById('عرضاوقاتالعمل');
+      const ايام = ['الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
+      let نص = '';
+      for (let i = 0; i < 7; i++) {
+        const y = اوقاتالعمل[i];
+        نص += `${ايام[i]} (${y.متاح ? y.من + '-' + y.إلى : 'أجازة'}) `;
+      }
+      el.textContent = نص;
+    }
+
+    // ============================================================
+    // التحقق من التوفر
+    // ============================================================
+
+    function التحققمنالتوفر() {
+      const التاريخ = document.getElementById('تاريخالموعد').value;
+      const الوقت = document.getElementById('وقتالموعد').value;
+      const حالة = document.getElementById('حالةالتوفر');
+
+      if (!التاريخ || !الوقت) { حالة.innerHTML = ''; return; }
+
+      const تاريخكائن = new Date(التاريخ + 'T' + الوقت);
+      const رقم اليوم = تاريخكائن.getDay();
+      const اوقات = اوقاتالعمل[رقم اليوم];
+
+      if (!اوقات.متاح) {
+        حالة.innerHTML = `<span class="شارةمحجوز">❌ يوم أجازة</span>`;
+        return;
+      }
+
+      if (الوقت < اوقات.من || الوقت > اوقات.إلى) {
+        حالة.innerHTML = `<span class="شارةمحجوز">⏰ خارج أوقات العمل</span>`;
+        return;
+      }
+
+      const حجوزات = جلبالحجوزات();
+      const محجوز = حجوزات.some(ح => ح.التاريخ === التاريخ && ح.الوقت === الوقت);
+
+      حالة.innerHTML = محجوز ?
+        `<span class="شارةمحجوز"><i class="fas fa-times-circle"></i> محجوز مسبقاً</span>` :
+        `<span class="شارةمتاح"><i class="fas fa-check-circle"></i> متاح للحجز</span>`;
+    }
+
+    // ============================================================
+    // التسجيل
+    // ============================================================
+
+    async function التسجيل() {
+      const الاسم = document.getElementById('الاسم').value.trim();
+      const رقمالتواصل = document.getElementById('رقمالتواصل').value.trim();
+      const البريد = document.getElementById('البريد').value.trim();
+      const التحدي = document.getElementById('التحدي').value.trim();
+      const الحلم = document.getElementById('الحلم').value.trim();
+      const التاريخ = document.getElementById('تاريخالموعد').value;
+      const الوقت = document.getElementById('وقتالموعد').value;
+
+      if (!الاسم || !رقمالتواصل || !البريد) {
+        تنبيه('⚠️ يرجى ملء الحقول الأساسية');
+        return;
+      }
+
+      if (!التاريخ || !الوقت) {
+        تنبيه('⚠️ يرجى اختيار موعد');
+        return;
+      }
+
+      // التحقق من التوفر
+      const حجوزات = جلبالحجوزات();
+      if (حجوزات.some(ح => ح.التاريخ === التاريخ && ح.الوقت === الوقت)) {
+        تنبيه('⛔ هذا الموعد محجوز مسبقاً');
+        return;
+      }
+
+      // حفظ
+      حجوزات.push({
+        id: توليدمعرف(),
+        الاسم,
+        رقمالتواصل,
+        البريد,
+        التحدي: التحدي || 'غير مذكور',
+        الحلم: الحلم || 'غير مذكور',
+        التاريخ,
+        الوقت,
+        تاريخ_الحجز: new Date().toISOString(),
+        تم_التذكير: false
+      });
+
+      حفظالحجوزات(حجوزات);
+      عرضالحجوزات();
+
+      تنبيه(`✅ تم التسجيل بنجاح! ${الاسم} · ${التاريخ} الساعة ${الوقت}`);
+
+      // تنظيف
+      document.getElementById('الاسم').value = '';
+      document.getElementById('رقمالتواصل').value = '';
+      document.getElementById('البريد').value = '';
+      document.getElementById('التحدي').value = '';
+      document.getElementById('الحلم').value = '';
+      التحققمنالتوفر();
+    }
+
+    // ============================================================
+    // عرض الحجوزات في لوحة التحكم
+    // ============================================================
+
+    function عرضالحجوزات() {
+      const حجوزات = جلبالحجوزات();
+      const container = document.getElementById('قائمةالحجوزات');
+
+      if (حجوزات.length === 0) {
+        container.innerHTML = `<div class="رسالةفارغة">📭 لا توجد حجوزات</div>`;
+        return;
+      }
+
+      let html = `<table><thead><tr><th>#</th><th>الاسم</th><th>رقم التواصل</th><th>البريد</th><th>التاريخ</th><th>الوقت</th><th>إجراء</th></tr></thead><tbody>`;
+      حجوزات.forEach((ح, i) => {
+        html += `
+          <tr>
+            <td>${i+1}</td>
+            <td>${ح.الاسم}</td>
+            <td>${ح.رقمالتواصل}</td>
+            <td>${ح.البريد}</td>
+            <td>${ح.التاريخ}</td>
+            <td>${ح.الوقت}</td>
+            <td><button class="زرحذف" onclick="حذف('${ح.id}')"><i class="fas fa-times"></i> حذف</button></td>
+          </tr>
+        `;
+      });
+      html += `</tbody></table>`;
+      container.innerHTML = html;
+    }
+
+    function حذف(id) {
+      if (!confirm('حذف الموعد؟')) return;
+      let حجوزات = جلبالحجوزات();
+      حجوزات = حجوزات.filter(ح => ح.id !== id);
+      حفظالحجوزات(حجوزات);
+      عرضالحجوزات();
+      تنبيه('🗑️ تم الحذف');
+    }
+
+    // ============================================================
+    // 🔥 التذكير - بيرسل على رقم الدكتور الشخصي
+    // ============================================================
+
+    function ارسال تذكير() {
+      const حجوزات = جلبالحجوزات();
+      const غير_مذكر = حجوزات.filter(ح => !ح.تم_التذكير);
+
+      if (غير_مذكر.length === 0) {
+        تنبيه('✅ كل الحجوزات تم تذكيرها');
+        return;
+      }
+
+      // تحديث الحالة
+      const محدثة = حجوزات.map(ح => {
+        if (!ح.تم_التذكير) ح.تم_التذكير = true;
+        return ح;
+      });
+      حفظالحجوزات(محدثة);
+      عرضالحجوزات();
+
+      // فتح واتساب برقم الدكتور الشخصي
+      const رسالة = `مرحباً د. وسام، هناك ${غير_مذكر.length} حجز جديد يحتاج إلى تأكيد.`;
+      window.open(`https://wa.me/${رقم_الدكتور_الشخصي}?text=${encodeURIComponent(رسالة)}`, '_blank');
+
+      تنبيه(`📱 تم فتح واتساب مع الدكتور (${غير_مذكر.length} حجز جديد)`);
+    }
+
+    // ============================================================
+    // تصدير البيانات
+    // ============================================================
+
+    function تصديرالبيانات() {
+      const حجوزات = جلبالحجوزات();
+      if (حجوزات.length === 0) {
+        تنبيه('⚠️ لا توجد بيانات');
+        return;
+      }
+      const blob = new Blob([JSON.stringify(حجوزات, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `حجوزات_${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      تنبيه('📥 تم التصدير');
+    }
+
+    // ============================================================
+    // مسح الكل
+    // ============================================================
+
+    function مسحالكل() {
+      if (!confirm('⚠️ مسح جميع الحجوزات؟')) return;
+      حفظالحجوزات([]);
+      عرضالحجوزات();
+      تنبيه('🧹 تم مسح الكل');
+    }
+
+    // ============================================================
+    // أزرار التواصل
+    // ============================================================
+
+    function فتحاتساب() {
+      const رقم = document.getElementById('رقمالتواصل').value.trim() || '201006874322';
+      window.open(`https://wa.me/${رقم.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('أهلاً أريد التسجيل')}`, '_blank');
+    }
+
+    function دخولفيسبوك() {
+      تنبيه('🔵 جاري التوجيه إلى فيسبوك...');
+      setTimeout(() => تنبيه('✅ تم الدخول (محاكاة)', 3000), 1500);
+    }
+
+    function اضافةلتقويمجوجل() {
+      const name = document.getElementById('الاسم').value.trim() || 'مستخدم';
+      const date = document.getElementById('تاريخالموعد').value;
+      const time = document.getElementById('وقتالموعد').value;
+
+      if (!date || !time) {
+        تنبيه('⚠️ حدد الموعد أولاً');
+        return;
+      }
+
+      const start = `${date}T${time}:00`;
+      const end = `${date}T${String(parseInt(time.split(':')[0]) + 1).padStart(2, '0')}:${time.split(':')[1]}:00`;
+      const url = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(`جلسة مع ${name}`)}&dates=${start.replace(/[-:]/g, '')}/${end.replace(/[-:]/g, '')}&details=${encodeURIComponent('جلسة فهم المشاعر والعلاقات')}`;
+
+      window.open(url, '_blank');
+      تنبيه('📅 تم فتح جوجل كالندر');
+    }
+
+    // ============================================================
+    // تشغيل الموقع
+    // ============================================================
+
+    document.addEventListener('DOMContentLoaded', function() {
+      // تعيين تاريخ افتراضي
+      const dateInput = document.getElementById('تاريخالموعد');
+      const tomorrow = new Date();
+      tomorrow.setDate(tomorrow.getDate() + 1);
+      dateInput.value = tomorrow.toISOString().split('T')[0];
+      dateInput.min = new Date().toISOString().split('T')[0];
+
+      عرضاوقاتالعمل();
+      عرضالحجوزات();
+      setTimeout(التحققمنالتوفر, 100);
+    });
+  </script>
+
+</body>
+</html>
